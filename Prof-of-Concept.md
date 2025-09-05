@@ -10,3 +10,4 @@
 
 ## Diagrama de arquitectura
 
+<img width="1085" height="678" alt="Diagrama de arquitectura drawio" src="https://github.com/user-attachments/assets/805e2d6f-b5c3-4526-935c-b254c599015e" />
