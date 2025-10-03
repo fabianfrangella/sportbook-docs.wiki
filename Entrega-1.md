@@ -2,18 +2,50 @@
 
 <img width="743" height="512" alt="casosdeusoentrega1 drawio" src="https://github.com/user-attachments/assets/7d0d8dcb-4aa1-4364-956b-77726424a2e7" />
 
-## Actores
-- **Jugador (autenticado):** acceso básico a información y configuración personal.
-- **Creador (organizador):** gestiona y finaliza eventos.
+## 📌 Descripción de los Casos de Uso 
 
-## Casos de uso
-1. **Ver detalles de un evento** *(Jugador, Creador)*  
-   Consulta fecha, lugar y participantes.
-2. **Configurar perfil por deporte** *(Jugador)*  
-   Define preferencias y datos del jugador por deporte (p. ej., posición).
-3. **Editar un evento** *(Creador)*  
-   Modifica fecha/lugar, organizador, costo, tamaño, etc.
-4. **Organizar táctica (fútbol)** *(Creador)*  
-   Define alineación/posiciones.
-5. **Cargar datos y finalizar un evento** *(Creador)*  
-   Registra resultados/estadísticas y cambia el estado a **finalizado**.
+---
+
+### 🧑‍💻 Actores
+- **Usuario**: representa a cualquier persona que ingresa a la aplicación.  
+- **Deportista**: representa a un usuario logueado.
+---
+
+### 🔑 Casos de uso
+
+1. **Registrarse**  
+   - El usuario puede crear una cuenta nueva para acceder a la aplicación.  
+
+2. **Ingresar**  
+   - Permite iniciar sesión y habilita el acceso a todas las funcionalidades.  
+
+3. **Configurar perfil por deporte**  
+   - Posibilidad de personalizar información por cada deporte (fútbol, vóley y pádel), como posiciones favoritas y preferencias.  
+
+4. **Crear evento deportivo**  
+   - Generar un nuevo evento de fútbol, vóley o pádel, con información como fecha, costo, cancha, etc.  
+
+5. **Visualizar eventos**  
+   - Consultar los eventos deportivos existentes (activos y finalizados).  
+
+6. **Unirse como jugador**  
+   - Opción para participar en un evento directamente.  
+
+7. **Ver detalles de un evento**  
+   - Acceso a la información completa de un evento específico.  
+   - Desde allí se pueden realizar acciones adicionales como editarlo o finalizarlo.  
+
+8. **Editar evento**  
+   - Modificar datos del evento (fecha, costo, tamaño de la cancha, táctica en caso de fútbol).  
+
+9. **Finalizar evento**  
+   - Cierra el evento y solicita cargar información como MVP del partido, ausencias y resultados.  
+
+10. **Cargar datos del evento**  
+    - Registro de las estadísticas básicas del encuentro (ej. goles, MVP, ausentes).  
+
+11. **Ver estadísticas**  
+    - Una vez finalizado un evento, el usuario puede consultar las estadísticas completas.  
+
+12. **Cerrar sesión**  
+    - Permite salir de la aplicación.
