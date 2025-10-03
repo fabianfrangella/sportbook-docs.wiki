@@ -1,6 +1,6 @@
 # Casos de uso — SportBook
 
-<img width="487" height="724" alt="use-case-diagram-entrega-1" src="https://github.com/user-attachments/assets/183ddf76-9db0-4653-9a8c-de58abdbfb05" />
+<img width="743" height="512" alt="casosdeusoentrega1 drawio" src="https://github.com/user-attachments/assets/7d0d8dcb-4aa1-4364-956b-77726424a2e7" />
 
 ## Actores
 - **Jugador (autenticado):** acceso básico a información y configuración personal.
