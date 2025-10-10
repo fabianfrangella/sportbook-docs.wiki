@@ -1,51 +1,64 @@
 # Casos de uso — SportBook
 
-<img width="743" height="512" alt="casosdeusoentrega1 drawio" src="https://github.com/user-attachments/assets/7d0d8dcb-4aa1-4364-956b-77726424a2e7" />
+<img width="571" height="681" alt="Sportbook casos de uso drawio (1)" src="https://github.com/user-attachments/assets/081ee2f5-743f-44f2-bb28-2b428f7fa1f8" />
+
 
 ## 📌 Descripción de los Casos de Uso 
 
 ---
 
 ### 🧑‍💻 Actores
-- **Usuario**: representa a cualquier persona que ingresa a la aplicación.  
-- **Deportista**: representa a un usuario logueado.
+- **Organizador**: representa a un usuario que organiza eventos.
+- **Deportista**: representa a un usuario que participa de los eventos.
 ---
 
 ### 🔑 Casos de uso
 
-* **Registrarse**  
-   - El usuario puede crear una cuenta nueva para acceder a la aplicación.  
-
-* **Ingresar**  
-   - Permite iniciar sesión y habilita el acceso a todas las funcionalidades.  
-
-* **Configurar perfil por deporte**  
-   - Posibilidad de personalizar información por cada deporte (fútbol, vóley y pádel), como posiciones favoritas y preferencias.  
-
-* **Crear evento deportivo**  
-   - Generar un nuevo evento de fútbol, vóley o pádel, con información como fecha, costo, cancha, etc.  
+## Modificados
 
 * **Visualizar eventos**  
-   - Consultar los eventos deportivos existentes (activos y finalizados).  
+   - El deportista hace click en la sección eventos.
+   - El sistema le muestra todos los eventos creados.
+   - **[Modificado]** El deportista hace click en "Ver detalles".
+   - **[Modificado]** El sistema le muestra los detalles del evento seleccionado.  
 
-* **Unirse como jugador**  
-   - Opción para participar en un evento directamente.  
+## Nuevos
 
-* **Ver detalles de un evento**  
-   - Acceso a la información completa de un evento específico.  
-   - Desde allí se pueden realizar acciones adicionales como editarlo o finalizarlo.  
+* **Configurar perfil deportivo**  
+   - El deportista hace click en la sección de configurar perfil.
+   - El sistema le muestra los deportes en los que puede configurar su perfil (FOOTBALL, PADDLE, VOLLEY).
+   - El deportista hace click en el deporte que desea configurar su perfil.
+   - El sistema le muestra el formulario con las especificaciones del deporte elegido.
+   - El deportista selecciona las opciones que lo identifican y envía el formulario.
+   - El deportista visualiza su pérfil actualizado.
 
 * **Editar evento**  
-   - Modificar datos del evento (fecha, costo, tamaño de la cancha, táctica en caso de fútbol).  
+   - El organizador hace click en "Ver detalles" de un evento.
+   - El sistema le muestra todos los detalles editables del evento.
+   - El organizador modifica los detalles que desee.
+   - El sistema le muestra un botón de "Guardar cambios".
+   - El organizador hace click en "Guardar cambios".
+   - El sistema muestra el evento con los detalles modificados.
 
+* **Organizar táctica** 
+    - El organizador hace click en "Ver detalles" de un evento. 
+    - El sistema le muestra los detalles tácticos del evento.
+    - El organizador selecciona las posiciones correspondientes a cada jugador del evento.
+    - El sistema le muestra la organización táctica actualizada.
+   
 * **Finalizar evento**  
-   - Cierra el evento y solicita cargar información como MVP del partido, ausencias y resultados.  
+   - El organizador hace click en "Ver detalles" de un evento.  
+   - El sistema le muestra un botón de "Finalizar evento".
+   - El organizador hace click en el botón de "Finalizar evento".
+   - El sistema le muestra un formulario para cargar los datos estadisticos del evento.
+   - El organizador carga los datos y hace click en guardar.
+   - El sistema le muestra el evento finalizado.
 
-* **Cargar datos del evento**  
-    - Registro de las estadísticas básicas del encuentro (ej. goles, MVP, ausentes).  
+* **Visualizar estadisticas**  
+   - El deportista hace click en "Ver detalles" de un evento finalizado.
+   - El sistema le muestra un botón de "Ver estadisticas".
+   - El deportista hace click en "Ver estadisticas".
+   - El sistema le muestra las estadisticas del evento finalizado.
 
-* **Ver estadísticas**  
-    - Una vez finalizado un evento, el usuario puede consultar las estadísticas completas.  
 
-* **Cerrar sesión**  
-    - Permite salir de la aplicación.
+
