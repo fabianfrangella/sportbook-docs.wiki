@@ -1,6 +1,6 @@
 Bienvenido a la wiki de sportbook!
 
-<img width="1536" height="1024" alt="logo3" src="https://github.com/user-attachments/assets/155af0ae-03fd-41e4-b2c0-a2db92355f02" />
+<img width="1080" height="720" alt="logo3" src="https://github.com/user-attachments/assets/155af0ae-03fd-41e4-b2c0-a2db92355f02" />
 
 
 Sportbook es una aplicación de licencia libre orientada a la organización centralizada de actividades deportivas recreativas.
