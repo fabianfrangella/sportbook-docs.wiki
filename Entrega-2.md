@@ -1,6 +1,6 @@
 # Casos de uso — SportBook
 
-<img width="571" height="681" alt="Sportbook casos de uso-entrega2 drawio" src="https://github.com/user-attachments/assets/e6cd2759-2e5c-4f13-89af-903f71402f4d" />
+<img width="571" height="681" alt="Sportbook casos de uso drawio (2)" src="https://github.com/user-attachments/assets/2b0615f0-d317-4829-9a8a-27ec8e6ca3ff" />
 
 # 📌 Descripción de los Casos de Uso 
 ---
