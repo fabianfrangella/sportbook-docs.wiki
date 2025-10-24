@@ -13,7 +13,7 @@
 
 ### 🔑 Casos de uso
 
-## Modificados
+### Modificados
 
 * **Visualizar eventos**  
    - El deportista hace click en la sección eventos.
