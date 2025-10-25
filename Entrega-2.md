@@ -26,6 +26,9 @@
       - Lugar, organizador, fecha y costo
       - Equipos y jugadores
       - Medidor de balance del evento
+   - Flujo anternativo:
+     - No hay eventos creados:
+       - El sistema le muestra la leyenda "No hay eventos"
 
 ## **Editar evento**  
 ### **Objetivo**
