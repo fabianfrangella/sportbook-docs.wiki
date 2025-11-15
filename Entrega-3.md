@@ -1,0 +1,1 @@
+<img width="600" height="1000" alt="casos_de_uso_entrega_3" src="https://github.com/user-attachments/assets/6e8db605-56d6-443e-80ff-d99b8197ca54" />
