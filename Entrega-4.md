@@ -21,7 +21,7 @@ Definir la posición estratégica de los jugadores en el campo de juego de maner
 - Tipo de evento: **Fútbol**.
 
 ### Escenario
-1. El organizador visualiza el componente de la cancha (**Football Pitch**) en el detalle del evento.
+1. El organizador visualiza la sección de cancha en el detalle del evento.
 2. **Asignación Manual:**
    - El organizador arrastra (*Drag & Drop*) a los jugadores desde la banca lateral hacia las posiciones tácticas en la cancha (GK, RB, CM, ST, etc.).
 3. **Asignación Automática (Auto-Organizar):**
