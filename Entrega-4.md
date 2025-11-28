@@ -1,4 +1,6 @@
-<img width="1160" height="1599" alt="Diagrama_entrega_4" src="https://github.com/user-attachments/assets/b46474e6-add0-4af4-853b-3db31574adc4" />
+# Casos de uso - SportBook
+
+<img width="600" height="1000" alt="Diagrama_entrega_4" src="https://github.com/user-attachments/assets/b46474e6-add0-4af4-853b-3db31574adc4" />
 
 # Casos de uso - SportBook (Entrega 4)
 
