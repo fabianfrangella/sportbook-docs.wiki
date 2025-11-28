@@ -1,6 +1,5 @@
 # Casos de uso - SportBook
-
-<img width="600" height="1000" alt="Diagrama_entrega_4" src="https://github.com/user-attachments/assets/b46474e6-add0-4af4-853b-3db31574adc4" />
+<img width="600" height="1000" alt="casos_de_uso_entrega_4" src="https://github.com/user-attachments/assets/5de334b2-1183-4f54-81e0-844fc57cb5db" />
 
 # Casos de uso - SportBook (Entrega 4)
 
