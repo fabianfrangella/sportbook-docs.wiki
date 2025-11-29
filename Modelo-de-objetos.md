@@ -1,1 +1,5 @@
-<img width="5160" height="7608" alt="Diagrama de Objetos - Sportbook" src="https://github.com/user-attachments/assets/06d5e041-15e9-4b39-ae17-bac898ff864a" />
+
+<img width="1488" height="4016" alt="Diagrama de Objetos - Sportbook - DrawIO drawio" src="https://github.com/user-attachments/assets/be16be31-cd10-4e07-97be-32d6a9171e50" />
+
+
+https://drive.google.com/file/d/1wFa1wc8_QLxKALRGIWvBGUjMtb1yukHv/view?usp=sharing
